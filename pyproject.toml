@@ -70,9 +70,9 @@ keywords = [
 dependencies = [
     "requests==2.32.5",
     "PySocks==1.7.1",
-    "pydantic==2.11.7",
+    "pydantic==1.10.13",
     "moviepy==1.0.3",
-    "pycryptodomex==3.23.0",
+    "pycryptodomex==3.19.1",
 ]
 
 [project.urls]
